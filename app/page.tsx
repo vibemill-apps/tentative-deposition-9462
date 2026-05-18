@@ -39,7 +39,7 @@ export default function Home() {
   const tickValues = [0, 25, 50, 75, 100, 125, 150];
 
   return (
-    <main className="min-h-screen bg-zinc-950 text-zinc-100 p-4 md:p-8">
+    <main className="min-h-screen bg-zinc-850 text-zinc-100 p-4 md:p-8">
       <div className="max-w-5xl mx-auto">
         {/* Title & caption */}
         <div className="mb-2>
